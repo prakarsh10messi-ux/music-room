@@ -1,0 +1,15 @@
+# On a server: put DOMAIN=music.yourdomain.com in .env, then: docker compose up -d --build
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment: { PORT: 8080, DATA_DIR: /data, TRUST_PROXY: 1 }
+    volumes: [data:/data]
+  caddy: # gets and renews the HTTPS certificate by itself
+    image: caddy:2-alpine
+    restart: unless-stopped
+    command: caddy reverse-proxy --from ${DOMAIN:?Set DOMAIN in .env} --to app:8080
+    ports: ['80:80', '443:443']
+    volumes: [caddy:/data]
+volumes: { data: {}, caddy: {} }

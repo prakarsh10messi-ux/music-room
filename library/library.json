@@ -1,0 +1,34 @@
+[
+  {
+    "id": "night-bus",
+    "title": "Night Bus",
+    "artist": "Library Originals",
+    "file": "night-bus.mp3",
+    "durationSec": 115.398,
+    "license": "Generated for this app, free to use"
+  },
+  {
+    "id": "rooftop",
+    "title": "Rooftop, 2 AM",
+    "artist": "Library Originals",
+    "file": "rooftop.mp3",
+    "durationSec": 101.965,
+    "license": "Generated for this app, free to use"
+  },
+  {
+    "id": "all-of-us",
+    "title": "All of Us at Once",
+    "artist": "Library Originals",
+    "file": "all-of-us.mp3",
+    "durationSec": 115.786,
+    "license": "Generated for this app, free to use"
+  },
+  {
+    "id": "sync-check",
+    "title": "Sync check",
+    "artist": "Ticks for lining up phones by ear",
+    "file": "sync-check.flac",
+    "durationSec": 60.0,
+    "license": "Generated for this app, free to use"
+  }
+]
